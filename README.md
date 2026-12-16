@@ -4,7 +4,7 @@
 
 ## Hi, I’m Karim 👋
 
-I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring.
+I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring. [Explore all six projects](https://miraksalama.github.io/).
 
 ## Local AI on AMD XDNA 1
 
@@ -12,9 +12,12 @@ I’m a developer in Egypt. I build Windows tools for local AI, graphics, and ha
 
 **[Phoenix XDNA 1 Runtime](https://github.com/MirakSalama/phoenix-xdna1-runtime)** lets Bionic use the NPU for part of the work of reading a prompt. On one Ryzen 5 8645HS laptop, version 0.4.0 cut the median wait for the first visible answer **from 7.93 seconds on CPU alone to 4.24 seconds with NPU assistance**. That was a warm run on LFM3-1.7B across four documents of roughly 1,000 tokens each. [Benchmark and GPU comparison](https://github.com/MirakSalama/phoenix-xdna1-runtime#what-gets-faster)
 
+**[XDNA First Gen Is Alive](https://github.com/MirakSalama/xdna-first-gen-is-alive)** is my research notebook on AMD’s first-generation Ryzen AI NPU. Follow the benchmarks from a single tile to all 20, including where memory traffic slows down local language models.
+
 ## Windows utilities
 
 - **[System Bio Mon](https://github.com/MirakSalama/System-Bio-Mon)** shows hardware readings and game frame times in a desktop overlay. Scan a QR code to follow them on your phone while you play.
 - **[Smart GPU Switcher](https://github.com/MirakSalama/Smart-GPU-Switcher)** sets the preferred GPU for a whole game at once, including games with separate launchers. You can also set a preference for an individual executable.
+- **[Timezone Switcher](https://github.com/MirakSalama/TimezoneSwitcher)** keeps US clocks in view, converts meeting times and restores your original Windows time zone when you close the app.
 
 I’m open to collaborating on NPU tooling and Windows utilities.
