@@ -4,11 +4,13 @@
 
 ## Hi, I’m Karim 👋
 
-I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring. [Explore all six projects](https://miraksalama.github.io/).
+I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring. [Explore all seven projects](https://miraksalama.github.io/).
 
 ## Local AI on AMD XDNA 1
 
 **[Phoenix AI](https://github.com/MirakSalama/Phoenix-AI)** brings local chat and voice to Windows laptops with a first-generation Ryzen AI processor. I use the NPU for language inference and speech recognition. The experiment logs show how I split work across processors and which approaches fell short.
+
+**[Phoenix Core](https://github.com/MirakSalama/phoenix-core)** is my Windows inference runtime for AMD XDNA 1. In a six-task LFM3 replay, removing repeated source material cut uncached input by 32% while keeping every visible answer the same. [See the measurements](https://miraksalama.github.io/phoenix-core/)
 
 **[Phoenix XDNA 1 Runtime](https://github.com/MirakSalama/phoenix-xdna1-runtime)** lets Bionic use the NPU for part of the work of reading a prompt. On one Ryzen 5 8645HS laptop, version 0.4.0 cut the median wait for the first visible answer **from 7.93 seconds on CPU alone to 4.24 seconds with NPU assistance**. That was a warm run on LFM3-1.7B across four documents of roughly 1,000 tokens each. [Benchmark and GPU comparison](https://github.com/MirakSalama/phoenix-xdna1-runtime#what-gets-faster)
 
