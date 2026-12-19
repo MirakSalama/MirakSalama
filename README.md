@@ -4,7 +4,7 @@
 
 ## Hi, I’m Karim 👋
 
-I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring. [Explore all seven projects](https://miraksalama.github.io/).
+I’m a developer in Egypt. I build Windows tools for local AI, graphics, and hardware monitoring. [Personal website](https://miraksalama.github.io/) · [Project directory](https://miraksalama.github.io/#projects).
 
 ## Local AI on AMD XDNA 1
 
