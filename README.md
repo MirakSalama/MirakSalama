@@ -18,6 +18,7 @@ I’m a developer in Egypt. I build Windows tools for local AI, graphics, and ha
 
 ## Windows utilities
 
+- **[Fold](https://github.com/MirakSalama/Fold)** transfers files between Windows PCs using lossless compression. Compare it with Windows copy on the same file and see where the time goes. [Portable preview](https://github.com/MirakSalama/Fold/releases/tag/v0.4.0)
 - **[System Bio Mon](https://github.com/MirakSalama/System-Bio-Mon)** shows hardware readings and game frame times in a desktop overlay. Scan a QR code to follow them on your phone while you play.
 - **[Smart GPU Switcher](https://github.com/MirakSalama/Smart-GPU-Switcher)** sets the preferred GPU for a whole game at once, including games with separate launchers. You can also set a preference for an individual executable.
 - **[Timezone Switcher](https://github.com/MirakSalama/TimezoneSwitcher)** keeps US clocks in view, converts meeting times and restores your original Windows time zone when you close the app.
